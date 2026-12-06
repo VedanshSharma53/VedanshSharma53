@@ -12,7 +12,7 @@
 
 ## 🚀 About Me
 
-<img align="right" alt="Vedansh Sharma" width="350" src="./IMG_1893.jpg"/>
+<img align="right" alt="Vedansh Sharma" width="350" src="./20260529_102453.jpg"/>
 
 - 🎓 3rd Year **Computer Science Student**
 - 💻 **SDE Intern** | Building production-grade projects
