@@ -1,123 +1,62 @@
-# 👋 Hi there, I'm **Vedansh Sharma**
+# Vedansh Sharma
 
-<div align="center">
+<img align="right" width="320" src="./20260529_102453.jpg" alt="Vedansh Sharma on a hilltop" />
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;SDE+Intern;MERN+Stack+Developer;AI+%26+Web+Dev+Enthusiast;Always+Learning+New+Tech)
+FDSE intern at the **Hyderabad Metropolitan Water Supply & Sewerage Board (HMWSSB)**, where I lead a team of interns building two systems used by the board's officials. Computer Science student at MLR Institute of Technology, Hyderabad, graduating in 2027.
 
-<img src="https://komarev.com/ghpvc/?username=VedanshSharma53&label=Profile+Views&color=000000&style=for-the-badge" alt="Profile Views" />
+I mostly work with **React, TypeScript, FastAPI and PostgreSQL**, and I like the parts of a project that come after the demo: access control, audit trails, deployment and the bug that only shows up in production.
 
-</div>
+[Portfolio](https://vedanshsharma.me) · [Résumé](https://vedanshsharma.me/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/vedansh-sharmaa/) · [svedansh0302@gmail.com](mailto:svedansh0302@gmail.com)
 
----
+<br clear="right" />
 
-## 🚀 About Me
+## Now: HMWSSB (Jan 2026 – present)
 
-<img align="right" alt="Vedansh Sharma" width="350" src="./20260529_102453.jpg"/>
+Both systems run on government servers: on-premise GPU machines with DNS through the State Data Center, audited (VAPT). The code is private, so here is what they do.
 
-- 🎓 3rd Year **Computer Science Student**
-- 💻 **SDE Intern** | Building production-grade projects
-- ⚡ Skilled in **MERN Stack**, **APIs**, and **AI integration**
-- 🤝 Open to collaboration on **full-stack or AI projects**
-- 🔍 Exploring **Web Performance** and **System Design**
-- 📧 **svedansh0302@gmail.com**
-- 🌐 **[Portfolio](https://vedanshsharma.me)**
+**GDWSS operations portal** · React, TypeScript, FastAPI, PostgreSQL
+- Planned the architecture for the Godavari Drinking Water Supply Scheme portal and wrote about half of its 471 commits.
+- Command centre for senior officials: water supplied (MGD), energy per MGD and open critical faults, from hourly readings logged by shift staff.
+- Daily water ledger: 8 forms for reservoir levels, inflows and drawls, with a draft → submitted → verified workflow and an audit trail.
+- Access control for 200 users: 7 roles scoped by phase, unit and subunit, plus TOTP two-factor login.
+- Deploys itself: a scheduled task pulls the `prod` branch every 3 minutes, rebuilds the frontend into IIS, restarts the FastAPI service and checks its health.
 
-<br clear="both"/>
+**Revenue dashboard** · FastAPI, PostgreSQL, Chart.js
+- Bills and payments sync nightly; officers drill down from municipal corporation to zone, division, circle and ward.
+- Fixed a production stall where an idle database session held a lock on the reporting view for 25 hours.
 
----
+## Before: WealthEra FinTech (Apr – Sep 2025)
 
-## 🧠 Tech Stack
+- OCR pipeline for 100+ portfolio documents a day, cutting manual data entry by about 80%.
+- Semantic search over financial documents: lookup time went from 115 s to 30 s.
 
-<div align="center">
+## Projects
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [KisaanSeva](https://github.com/VedanshSharma53/Kisaan-Setu-Fair-Trade-Fresh-Produce) · [live](https://kisaansevaprod.vercel.app/) | Farmers list crops on a map; buyers pay through Razorpay | Node.js, Express, MongoDB, Mapbox |
+| [Document RAG chatbot](https://github.com/VedanshSharma53/KD-83) | Answers questions from uploaded PDFs and DOCX files | FastAPI, Milvus, AWS, Docker, GitHub Actions |
+| [Vehicle damage detection](https://github.com/VedanshSharma53/DMG-DTN) | Finds new dents and scratches by comparing before and after videos | YOLO, OpenCV |
+| [DecisionFlow](https://github.com/VedanshSharma53/decisionflow) | Tracks the decisions made in meetings | React, Socket.IO, Claude API |
+| [RFPilot](https://github.com/VedanshSharma53/RFPClient) | Drafts RFP sections from SharePoint files | FastAPI, Milvus, OpenAI |
+| [WebGen](https://github.com/VedanshSharma53/webgen) | Generates websites from a prompt | FastAPI, Next.js |
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+## Stack
 
-**Backend & Database**  
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,tailwind,fastapi,nodejs,express,postgres,mongodb,prisma,docker,githubactions,aws,linux,git,tensorflow,opencv&perline=10" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind, FastAPI, Node.js, Express, PostgreSQL, MongoDB, Prisma, Docker, GitHub Actions, AWS, Linux, Git, TensorFlow, OpenCV" />
+</p>
 
-**Tools & IDEs**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-F76935?style=for-the-badge&logo=postman&logoColor=white)
+Also: SQL, Java, C++, Socket.IO, Milvus, Sentence Transformers, YOLO, Google Vision OCR, IIS, NSSM.
 
-</div>
+## Wins
 
----
+- **1st, Web Mania 2.0** (40+ teams, 48 hours). Built a [placement portal](https://github.com/VedanshSharma53/Placements-Platform) for the college; won a cash prize and an internship offer.
+- **1st, Innovation Challenge** (160+ participants). Built a [project](https://github.com/VedanshSharma53/Micro-Projects) the college administration adopted, used by 600+ students.
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=VedanshSharma53&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VedanshSharma53&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=VedanshSharma53&theme=onedark&row=1&no-bg=true&margin-w=15)
-
-</div>
-
----
-
-## 🧩 Dev Card
-
-<div align="center">
-
-[![Metrics](https://github-readme-activity-graph.vercel.app/graph?username=VedanshSharma53&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```js
-const vedansh = {
-  currentRole: "SDE Intern",
-  learning: ["MongoDB", "Express.js", "Machine Learning"],
-  openTo: "Software Engineer Intern roles",
-  collab: "MERN or AI-based projects",
-  hobbies: ["Coding", "Tech Exploration", "Problem Solving"]
-};
-
-```
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedansh-sharmaa/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://vedanshsharma.works)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:svedansh0302@gmail.com)
-
-</div>
-
----
-
-<div align="center"> <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-
-Thanks for visiting! 😊
-⭐ From VedanshSharma53
-
-</div> ```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=VedanshSharma53&theme=dark&hide_border=true&background=0D1117" />
+    <img src="https://streak-stats.demolab.com?user=VedanshSharma53&hide_border=true" alt="GitHub contribution streak" />
+  </picture>
+</p>
